@@ -1,12 +1,39 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
-<title>schallten — backend developer</title>
+<title>Abhinav (schallten) — Backend Engineer</title>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="schallten — backend developer. Full-stack developer who prefers the server-side.">
+<meta name="description" content="Abhinav (schallten) — Backend Engineer based in Bhubaneswar, India. Building backend and networked systems in Go and Python: a mail server from the RFC specs, a Docker dev-environment service, and a Wi-Fi indoor positioning backend. Open to Backend / SDE internships.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Abhinav (schallten) — Backend Engineer">
+<meta property="og:description" content="Backend Engineer in Go &amp; Python. Mail server from RFC specs, Docker dev-environment service, Wi-Fi positioning backend. Open to Backend / SDE internships.">
+<meta property="og:url" content="https://schallten.github.io/">
+<meta property="og:image" content="https://schallten.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Abhinav (schallten) — Backend Engineer">
+<meta name="twitter:description" content="Backend Engineer in Go &amp; Python. Open to Backend / SDE internships.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%230c0c0e'/><text x='8' y='12' font-family='monospace' font-size='10' fill='%2383d88a' text-anchor='middle'>s</text></svg>">
 <link rel="stylesheet" href="schallten.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Abhinav",
+  "alternateName": "schallten",
+  "jobTitle": "Backend Engineer",
+  "description": "Backend Engineer building networked systems in Go and Python.",
+  "email": "mailto:1899abhinav@gmail.com",
+  "url": "https://schallten.github.io/",
+  "address": { "@type": "PostalAddress", "addressLocality": "Bhubaneswar", "addressRegion": "Odisha", "addressCountry": "IN" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Kalinga Institute of Industrial Technology (KIIT)" },
+  "sameAs": [
+    "https://github.com/schallten",
+    "https://www.linkedin.com/in/abhinav-592907335/"
+  ],
+  "knowsAbout": ["Go", "Python", "C++", "Docker", "PostgreSQL", "Linux"]
+}
+</script>
 <script>
 /* no-flash theme bootstrap: localStorage > system > dark */
 (function () {
@@ -26,9 +53,11 @@
   <div class="glow" aria-hidden="true"></div>
 
   <header>
-    <nav class="pills">
+    <nav class="pills" aria-label="Primary">
       <a href="index.html">~</a>
       <a href="#projects">projects</a>
+      <a href="#skills">skills</a>
+      <a href="#education">education</a>
       <a href="resume.pdf">resume</a>
       <a href="#contact">contact</a>
     </nav>
@@ -39,132 +68,126 @@
   </header>
 
   <main>
-    <h1 class="name">schallten</h1>
-    <p class="role">backend developer / go &middot; python &middot; c++ &middot; nim</p>
+    <h1 class="name">Abhinav <span class="handle">(schallten)</span></h1>
+    <p class="role">Backend Engineer &mdash; Go &middot; Python &middot; C++ &middot; Gleam</p>
+    <p class="availability"><span class="dot" aria-hidden="true"></span> Bhubaneswar, India &middot; Open to Backend / SDE Internships &middot; Remote / Hybrid</p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#projects">View projects</a>
+      <a class="btn" href="resume.pdf">Download resume</a>
+      <a class="btn" href="mailto:1899abhinav@gmail.com">1899abhinav@gmail.com</a>
+    </div>
 
     <section class="bio">
-      <p>Hi, I'm Abhinav (known as <a class="link" href="https://github.com/schallten">schallten</a> on the internet), a Computer Science undergraduate who has been building things for the web since 2024.</p>
-      <p>I mainly work with Go, Python, C++ and C. I like the parts of programming that live close to the machine: protocols, sockets, file formats, version control, mail servers.</p>
-      <p>Currently open to interesting full-stack and backend engineering opportunities.</p>
+      <p>Third-year BTech Computer Science and Systems Engineering student at KIIT, building backend and networked systems in Go and Python.</p>
+      <p>I like the parts of programming that live close to the machine: protocols, sockets, file formats, version control and mail servers. Recent work includes a mail server written from the RFC specifications, a service that provisions temporary Docker dev environments, and the backend for a Wi-Fi indoor positioning system.</p>
+      <p>Looking for Backend / SDE internship opportunities where I can work on server-side systems in Go or Python.</p>
       <p class="linkrow">
-        <a class="link" href="resume.pdf">resume
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
-        </a>
         <a class="link" href="https://github.com/schallten">github
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
         </a>
         <a class="link" href="https://www.linkedin.com/in/abhinav-592907335/">linkedin
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
         </a>
+        <a class="link" href="mailto:1899abhinav@gmail.com">1899abhinav@gmail.com
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
       </p>
-
-      <p class="reach">feel free to reach me out at <a class="link" href="mailto:1899abhinav@gmail.com">email</a> or drop a <a class="link" href="https://www.linkedin.com/in/abhinav-592907335/">message</a>.</p>
     </section>
 
-    <div class="cards">
-      <a class="gh-card pop" href="https://github.com/schallten" target="_blank" rel="noreferrer">
-        <img src="https://avatars.githubusercontent.com/u/166111488?v=4" alt="" width="564" height="642" loading="lazy">
-        <span class="gh-top">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0C17.8 4.6 18.8 5 18.8 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6a11.5 11.5 0 0 0 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
-        </span>
-        <span class="gh-meta">
-          <strong>GitHub</strong>
-          <span>My Projects</span>
-        </span>
-      </a>
+    <h2 class="sec" id="skills">Technical Skills</h2>
+    <dl class="skills">
+      <div class="skill-row"><dt>Languages</dt><dd>Go &middot; Python &middot; JavaScript &middot; C++ &middot; Java &middot; Gleam</dd></div>
+      <div class="skill-row"><dt>Backend &amp; Tools</dt><dd>Docker &middot; FastAPI &middot; SQLite &middot; Linux &middot; Git &middot; WebSockets</dd></div>
+      <div class="skill-row"><dt>Frontend</dt><dd>React</dd></div>
+      <div class="skill-row"><dt>Spoken</dt><dd>English (Proficient) &middot; Hindi (Native)</dd></div>
+    </dl>
 
-      <div class="stat-card pop">
-        <div class="heat" aria-hidden="true">
-          <i class="e"></i><i style="--c:#0e4429"></i><i style="--c:#006d32"></i><i style="--c:#0e4429"></i><i class="e"></i><i style="--c:#39d353"></i><i style="--c:#0e4429"></i><i style="--c:#006d32"></i><i class="e"></i><i style="--c:#0e4429"></i><i style="--c:#006d32"></i><i class="e"></i>
-          <i style="--c:#0e4429"></i><i class="e"></i><i style="--c:#39d353"></i><i style="--c:#006d32"></i><i style="--c:#0e4429"></i><i class="e"></i><i style="--c:#0e4429"></i><i style="--c:#006d32"></i><i style="--c:#39d353"></i><i class="e"></i><i style="--c:#0e4429"></i><i style="--c:#006d32"></i>
-          <i class="e"></i><i style="--c:#0e4429"></i><i style="--c:#0e4429"></i><i class="e"></i><i style="--c:#006d32"></i><i style="--c:#0e4429"></i><i style="--c:#39d353"></i><i class="e"></i><i style="--c:#006d32"></i><i style="--c:#0e4429"></i><i class="e"></i><i style="--c:#0e4429"></i>
-          <i style="--c:#0e4429"></i><i style="--c:#006d32"></i><i class="e"></i><i style="--c:#0e4429"></i><i class="e"></i><i style="--c:#39d353"></i><i style="--c:#006d32"></i><i style="--c:#0e4429"></i><i class="e"></i><i style="--c:#006d32"></i><i style="--c:#0e4429"></i><i class="e"></i>
-        </div>
-        <div class="stat-row">
-          <div><span>Stars:</span> <b>10</b></div>
-          <div><span>Followers:</span> <b>11</b></div>
-          <div><span>Repos:</span> <b>16</b></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="cards">
-      <div class="tiles">
-        <a class="tile tile-li pop" href="https://www.linkedin.com/in/abhinav-592907335/" target="_blank" rel="noreferrer">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
-          <small>(serious stuff)</small>
-        </a>
-        <a class="tile tile-resume pop" href="resume.pdf" target="_blank" rel="noreferrer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg>
-          <small>(hire me)</small>
-        </a>
-      </div>
-
-      <div class="marquee-card">
-        <div class="marquee">
-          <div class="track">
-            <span class="chip"><img src="https://cdn.simpleicons.org/go" alt="Go" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/python" alt="Python" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/cplusplus" alt="C++" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/c" alt="C" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/nim" alt="Nim" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/postgresql" alt="PostgreSQL" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/docker" alt="Docker" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/go" alt="" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/python" alt="" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/cplusplus" alt="" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/c" alt="" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/nim" alt="" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/postgresql" alt="" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/docker" alt="" loading="lazy"></span>
-          </div>
-        </div>
-        <div class="marquee">
-          <div class="track rev">
-            <span class="chip"><img src="https://cdn.simpleicons.org/git" alt="Git" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/linux" alt="Linux" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/neovim" alt="Neovim" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/gnubash" alt="Bash" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/nginx" alt="NGINX" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/redis" alt="Redis" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/nim" alt="Nim" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/postgresql" alt="PostgreSQL" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/git" alt="" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/linux" alt="" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/neovim" alt="" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/gnubash" alt="" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/nginx" alt="" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/redis" alt="" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/nim" alt="" loading="lazy"></span>
-            <span class="chip"><img src="https://cdn.simpleicons.org/postgresql" alt="" loading="lazy"></span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <h2 class="sec" id="projects">Projects</h2>
+    <h2 class="sec" id="projects">Selected Projects</h2>
     <ul class="projects">
-      <li><a class="pcard" href="https://schallten.github.io/container-provider/"><b>Container Provider</b><span>on-demand temporary cloud dev environments</span></a></li>
-      <li><a class="pcard" href="https://github.com/schallten/pmg"><b>PMG</b><span>poor man's git, custom version control CLI + dashboard</span></a></li>
-      <li><a class="pcard" href="https://github.com/schallten/tinyMail"><b>TinyMail</b><span>SMTP/POP3 mail server in pure Go</span></a></li>
-      <li><a class="pcard" href="https://github.com/schallten/battleship"><b>Battleship</b><span>1v1 battleship over raw UDP, in Zig</span></a></li>
-      <li><a class="pcard" href="https://github.com/schallten/micro-tftp"><b>Micro-TFTP</b><span>trivial file transfer over UDP, in Python and C</span></a></li>
-      <li><a class="pcard" href="https://github.com/schallten/postmark"><b>Postmark</b><span>tiny Nim static site generator</span></a></li>
+      <li class="project">
+        <div class="p-head">
+          <b>TempDev &mdash; Temporary Cloud Dev Environments</b>
+          <span class="p-date">05/2026 &ndash; 06/2026</span>
+        </div>
+        <p class="tags">Go &middot; Docker &middot; WebSockets &middot; Cloudflared</p>
+        <ul class="p-points">
+          <li>Self-hosted service provisioning isolated Docker containers with a browser terminal over WebSocket, per-environment SSH keys, and a public HTTPS URL via Cloudflare tunnel.</li>
+          <li>Caps each container at 512&nbsp;MB RAM, 0.5 CPU and 64 processes, runs non-root, and blocks cloud metadata endpoints. Benchmarked at ~400&nbsp;ms per container, 20 in ~1.6&nbsp;s.</li>
+        </ul>
+        <p class="p-links">
+          <a class="link" href="https://schallten.github.io/container-provider/">live demo</a>
+          <a class="link" href="https://github.com/schallten/container-provider">source code</a>
+        </p>
+      </li>
+
+      <li class="project">
+        <div class="p-head">
+          <b>TinyMail &mdash; Mail Server</b>
+          <span class="p-date">08/2026</span>
+        </div>
+        <p class="tags">Go &middot; TCP &middot; SMTP (RFC 5321) &middot; POP3 (RFC 1939)</p>
+        <ul class="p-points">
+          <li>Implemented SMTP and POP3 servers from the specifications with zero dependencies; tested with Thunderbird.</li>
+          <li>Stores mail as <code>.eml</code> files using crash-safe writes (temp file, fsync, rename), so a crash never leaves a half-written message; per-user mailboxes behind password auth.</li>
+        </ul>
+        <p class="p-links">
+          <a class="link" href="https://github.com/schallten/tinyMail">source code</a>
+        </p>
+      </li>
+
+      <li class="project">
+        <div class="p-head">
+          <b>Wi-Fi Indoor Positioning &mdash; Backend (Team Project)</b>
+          <span class="p-date">07/2026 &ndash; present</span>
+        </div>
+        <p class="tags">Gleam &middot; Erlang/BEAM &middot; SQLite &middot; Turso/libSQL</p>
+        <ul class="p-points">
+          <li>Sole backend author: per-room Wi-Fi signal statistics (running mean and variance) with confidence-scored room matching; identifies the room from phone scans, with no GPS or extra hardware.</li>
+          <li>JWT access-code auth, SQLite locally with Turso/libSQL in the cloud behind one interface, plus rate limiting. 76 automated tests.</li>
+        </ul>
+        <p class="p-links">
+          <a class="link" href="https://github.com/Raunderz/ibnIPS">source code</a>
+        </p>
+      </li>
     </ul>
 
+    <h3 class="subsec">Other Experiments</h3>
+    <ul class="other">
+      <li><a class="link" href="https://github.com/schallten/pmg"><b>PMG</b></a> &mdash; Git-like version control CLI in Go (SHA-256 hashing) with a React/FastAPI dashboard. Deliberately linear-history only, as a study of Git&rsquo;s object model. <span class="p-date">10/2025 &ndash; 12/2025</span></li>
+      <li><a class="link" href="https://github.com/schallten/micro-tftp"><b>Micro-TFTP</b></a> &mdash; Trivial File Transfer Protocol over UDP, in Python and C.</li>
+      <li><a class="link" href="https://github.com/schallten/battleship"><b>Battleship</b></a> &mdash; 1v1 Battleship over raw UDP, in Zig.</li>
+      <li><a class="link" href="dbms.html"><b>ER Diagram Generator</b></a> &mdash; Browser tool to generate database ER diagrams.</li>
+    </ul>
+
+    <h2 class="sec" id="education">Education</h2>
+    <div class="edu">
+      <div class="p-head">
+        <b>Kalinga Institute of Industrial Technology (KIIT)</b>
+        <span class="p-date">08/2024 &ndash; 06/2028</span>
+      </div>
+      <p class="tags">BTech, Computer Science and Systems Engineering &middot; Bhubaneswar, Odisha, India</p>
+    </div>
+
     <div class="form-card" id="contact">
-      <h2>Drop a message</h2>
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li><span>Email</span><a class="link" href="mailto:1899abhinav@gmail.com">1899abhinav@gmail.com</a></li>
+        <li><span>LinkedIn</span><a class="link" href="https://www.linkedin.com/in/abhinav-592907335/">linkedin.com/in/abhinav-592907335</a></li>
+        <li><span>GitHub</span><a class="link" href="https://github.com/schallten">github.com/schallten</a></li>
+        <li><span>Location</span>Bhubaneswar, Odisha, India &middot; Open to Remote / Hybrid</li>
+      </ul>
       <form id="shout" novalidate>
         <input type="email" name="email" placeholder="your email" required autocomplete="email">
         <textarea name="message" placeholder="your message here" required></textarea>
         <div class="form-foot"><button class="send" type="submit">Send</button></div>
       </form>
-      <p class="form-note">opens your mail client &mdash; nothing is stored.</p>
+      <p class="form-note">Email is the fastest way to reach me. The form opens your mail client &mdash; nothing is stored.</p>
     </div>
   </main>
 
   <footer>
-    <span>&copy; 2026 schallten &middot; design inspired by <a href="https://www.0xn1nja.dev/" target="_blank" rel="noreferrer">0xn1nja</a></span>
+    <span>&copy; 2026 Abhinav (schallten) &middot; design inspired by <a href="https://www.0xn1nja.dev/" target="_blank" rel="noreferrer">0xn1nja</a></span>
     <span class="foot-right">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0C17.8 4.6 18.8 5 18.8 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6a11.5 11.5 0 0 0 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
       <a href="https://github.com/schallten">schallten</a>
