@@ -5,7 +5,9 @@
 // Education. One page, single column, standard section titles, no columns.
 //
 // EDIT: only the `cv` dictionary below. Everything after it is layout.
-//   **bold** renders bold, `mono` renders in mono.
+//   *single asterisks* render bold (NOTE: **double** is a no-op here, the
+//   markup() splitter below splits on "*" one char at a time), `mono` renders
+//   in mono.
 //
 // BUILD: typst compile resume.typ        (writes resume.pdf next to this file)
 
@@ -45,8 +47,8 @@
           meta: ("Go", "TCP"),
           date: "08/2026",
           bullets: (
-            "Implemented SMTP (RFC 5321) and POP3 (RFC 1939) servers from the specifications, with zero dependencies; tested with Thunderbird",
-            "Stores mail as `.eml` files using crash-safe writes *(temp file, fsync, rename)*, so a crash never leaves a half-written message; per-user mailboxes behind password auth",
+            "Implemented SMTP (RFC 5321) and POP3 (RFC 1939) from the specifications: *16 protocol commands*, all 9 that POP3 requires, with zero dependencies; tested with Thunderbird",
+            "Stores mail as `.eml` in RFC 2822 format, written crash-safely *(temp file, fsync, rename)*, so a crash leaves no partial file; per-user mailboxes, 8-char SHA256 filenames",
           ),
         ),
         (
@@ -56,7 +58,7 @@
           date: "05/2026 - 06/2026",
           bullets: (
             "Self-hosted service provisioning isolated Docker containers with a browser terminal over WebSocket, per-environment SSH keys, and a public HTTPS URL via Cloudflare tunnel",
-            "Caps each container at 512 MB RAM, 0.5 CPU and 64 processes, runs non-root, and blocks cloud metadata endpoints; benchmarked at **~400 ms** per container, 20 in **~1.6 s**",
+            "Caps each container at 512 MB RAM, 0.5 CPU and 64 processes, runs non-root, and blocks cloud metadata endpoints; benchmarked at *~400 ms* per container, 20 in *~1.6 s*",
           ),
         ),
         (
@@ -75,8 +77,8 @@
           meta: ("Go", "FastAPI", "React"),
           date: "10/2025 - 12/2025",
           bullets: (
-            "Built a Git-like version control CLI in Go with SHA256 content hashing, plus a React/FastAPI dashboard for browsing repositories and commit history",
-            "Deliberately simplified as a learning project - linear history only, no branching - to study how Git's object model works",
+            "Built a Git-like version control system - Go CLI, FastAPI/React repo dashboard, Python web IDE - *4 components*, *6,521 lines* over 40 files, SHA256 content hashing",
+            "Kept history linear - with no branching, push/pull reconciles per-file SHA256 hashes against the server, so no merge algorithm is needed; trade-off documented in README",
           ),
         ),
       ),
@@ -105,7 +107,8 @@
 #let accent = rgb("#2d4a7c")
 #let rule = rgb("#b6bbc6")
 
-// **bold** and `mono` markup, written inline in the data strings
+// *single-asterisk* bold and `mono` markup, written inline in the data strings
+// (double asterisks silently do NOT bold - see markup() below)
 #let markup(t) = {
   let out = ()
   for (i, seg) in t.split("*").enumerate() {
