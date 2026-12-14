@@ -26,14 +26,15 @@
     ),
   ),
 
-  summary: "Third-year BTech CS student at KIIT building backend and networked projects in Go and Python: a mail server written from the RFC specifications, a service that provisions temporary Docker dev environments, and the positioning backend for a Wi-Fi indoor location system.",
+  summary: "Computer Science student at KIIT focused on backend and systems engineering. Built Go and Python projects including an RFC-based mail server, an AI coding-agent runtime with Docker sandboxed execution, and a Wi-Fi indoor positioning backend.",
 
   sections: (
     (
       title: "Technical Skills",
       groups: (
-        ("Languages", ("Go", "Python", "JavaScript", "C++", "Java", "Gleam")),
-        ("Backend and Tools", ("Docker", "FastAPI", "SQLite", "Linux", "Git", "WebSockets")),
+        ("Languages", ("Go", "Python", "JavaScript", "C++", "Java")),
+        ("Backend", ("FastAPI", "Docker", "PostgreSQL", "SQLite", "WebSockets")),
+        ("Tools", ("Linux", "Git")),
         ("Frontend", ("React",)),
         ("Spoken", ("English (Proficient)", "Hindi (Native)")),
       ),
@@ -45,40 +46,29 @@
           title: "Mail server",
           href: "https://github.com/schallten/tinyMail",
           meta: ("Go", "TCP"),
-          date: "08/2026",
           bullets: (
             "Implemented SMTP (RFC 5321) and POP3 (RFC 1939) from the specifications: *16 protocol commands*, all 9 that POP3 requires, with zero dependencies; tested with Thunderbird",
             "Stores mail as `.eml` in RFC 2822 format, written crash-safely *(temp file, fsync, rename)*, so a crash leaves no partial file; per-user mailboxes, 8-char SHA256 filenames",
           ),
         ),
         (
-          title: "TempDev - temporary cloud dev environments",
-          href: "https://github.com/schallten/container-provider",
-          meta: ("Go", "Docker", "WebSockets", "Cloudflared"),
-          date: "05/2026 - 06/2026",
+          title: "Titan - AI coding agent runtime",
+          href: "https://github.com/schallten/TITAN",
+          meta: ("Python", "FastAPI", "Docker", "PostgreSQL"),
           bullets: (
-            "Self-hosted service provisioning isolated Docker containers with a browser terminal over WebSocket, per-environment SSH keys, and a public HTTPS URL via Cloudflare tunnel",
-            "Caps each container at 512 MB RAM, 0.5 CPU and 64 processes, runs non-root, and blocks cloud metadata endpoints; benchmarked at *~400 ms* per container, 20 in *~1.6 s*",
+            "Built a self-hosted AI coding-agent runtime that executes coding tasks as tracked jobs with an autonomous tool-use loop (read/write/run files) via OpenRouter",
+            "Isolated each job in a Docker sandbox with a per-task workspace, memory/CPU/pid limits, no network access, and a read-only filesystem",
+            "Implemented persisted job state/logs, async background execution with bounded concurrency, LLM retries, and restart/orphan-container recovery",
+            "Built a web dashboard to submit tasks, monitor execution logs and results, and download generated files; covered by *70 automated tests*",
           ),
         ),
         (
           title: "Wi-Fi indoor positioning - backend (team project)",
           href: "https://github.com/Raunderz/ibnIPS",
           meta: ("Gleam", "Erlang", "SQLite", "Turso"),
-          date: "07/2026 - present",
           bullets: (
-            "Sole backend author: per-room Wi-Fi signal statistics (running mean and variance) with confidence-scored room matching, Gleam on Erlang/BEAM; identifies the room from phone scans, with no GPS or extra hardware",
-            "JWT access-code auth and SQLite locally with Turso/libSQL in the cloud behind one interface, plus rate limiting; 76 automated tests",
-          ),
-        ),
-        (
-          title: "PMG - version control experiment",
-          href: "https://github.com/schallten/pmg",
-          meta: ("Go", "FastAPI", "React"),
-          date: "10/2025 - 12/2025",
-          bullets: (
-            "Built a Git-like version control system - Go CLI, FastAPI/React repo dashboard, Python web IDE - *4 components*, *6,521 lines* over 40 files, SHA256 content hashing",
-            "Kept history linear - with no branching, push/pull reconciles per-file SHA256 hashes against the server, so no merge algorithm is needed; trade-off documented in README",
+            "Sole backend author of a Wi-Fi indoor positioning API: per-room signal statistics (running mean/variance) with confidence-scored room matching, built in Gleam on Erlang/BEAM with no GPS or extra hardware",
+            "JWT access-code auth, SQLite locally with Turso/libSQL in the cloud behind one interface, and rate limiting; 76 automated tests",
           ),
         ),
       ),
@@ -140,54 +130,58 @@
 #set document(title: cv.name + " - Resume", author: cv.name)
 #set page(
   paper: "a4",
-  margin: (top: 15mm, bottom: 12mm, left: 22mm, right: 22mm),
+  margin: (top: 14mm, bottom: 12mm, left: 18mm, right: 18mm),
 )
-#set text(font: "Inter", size: 10.4pt, fill: body, tracking: -0.004em)
-#set par(justify: false, leading: 0.94em)
+#set text(font: "Inter", size: 10.2pt, fill: body, tracking: -0.004em)
+#set par(justify: false, leading: 0.96em)
 #set list(
-  marker: text(size: 7.6pt, fill: muted)[•],
+  marker: text(size: 7pt, fill: muted)[•],
   indent: 0pt,
-  body-indent: 11.5pt,
-  spacing: 4.6pt,
+  body-indent: 10pt,
+  spacing: 4.8pt,
 )
 
-#let section(title) = block(above: 13pt, below: 8pt, width: 100%)[
-  #block(above: 0pt, below: 4pt, width: 100%)[
-    #text(weight: 650, size: 10.5pt, fill: ink, tracking: 0.01em)[#title]
-    #box(width: 1fr)
-    #line(length: 100%, stroke: 1pt + rule)
-  ]
+#let section(title) = block(above: 14pt, below: 9pt, width: 100%)[
+  #grid(
+    columns: (auto, 1fr),
+    gutter: 8pt,
+    align: (left + horizon, right + horizon),
+    text(weight: 650, size: 10pt, fill: ink, tracking: 0.02em)[#upper(title)],
+    line(length: 100%, stroke: 0.7pt + rule),
+  )
 ]
 
 #let entry-title(e) = {
   if "href" in e {
-    link(e.href)[#text(weight: 600, size: 12.6pt, fill: accent)[#e.title]]
+    link(e.href)[#text(weight: 600, size: 10.8pt, fill: accent)[#e.title]]
   } else {
-    text(weight: 600, size: 12.6pt, fill: ink)[#e.title]
+    text(weight: 600, size: 10.8pt, fill: ink)[#e.title]
   }
 }
 
-#let entry(e) = block(above: 0pt, below: 12.5pt, width: 100%, breakable: false)[
-  #block(above: 0pt, below: 5pt, width: 100%)[
+#let entry(e) = block(above: 0pt, below: 11pt, width: 100%, breakable: false)[
+  #block(above: 0pt, below: 3pt, width: 100%)[
     #entry-title(e)
-    #box(width: 1fr)[
-      #align(right)[#text(font: "IBM Plex Mono", size: 8.4pt, fill: muted)[#e.date]]
+    #if "date" in e [
+      #box(width: 1fr)[
+        #align(right)[#text(font: "IBM Plex Mono", size: 8.2pt, fill: muted)[#e.date]]
+      ]
     ]
   ]
   #if "meta" in e [
     #block(above: 0pt, below: 0pt, width: 100%)[
-      #text(size: 9.5pt, fill: muted)[#e.meta.join("  ·  ")]
+      #text(size: 9pt, fill: muted)[#e.meta.join("  ·  ")]
       #box(width: 1fr)[
         #align(right)[
           #if "href" in e [
-            #text(font: "IBM Plex Mono", size: 8.4pt, fill: muted)[#slug(e.href)]
+            #text(font: "IBM Plex Mono", size: 7.9pt, fill: muted)[#slug(e.href)]
           ]
         ]
       ]
     ]
   ]
   #if "bullets" in e [
-    #v(6pt)
+    #v(5pt)
     #list(..e.bullets.map(b => parse(b)))
   ]
 ]
@@ -196,12 +190,12 @@
 // spacer so every value starts at the same x. A grid would align just as
 // well but extract column-major, which breaks the label/value pairing in
 // ATS parsers -- this file deliberately avoids columns and tables.
-#let skill-row(label, values) = block(above: 0pt, below: 5.5pt, width: 100%)[
-  #let lbl = text(weight: 600, size: 10.4pt, fill: ink)[#label]
+#let skill-row(label, values) = block(above: 0pt, below: 5pt, width: 100%)[
+  #let lbl = text(weight: 600, size: 9.8pt, fill: ink)[#label]
   #context [
     #lbl
-    #box(width: 44mm - measure(lbl).width)
-    #text(size: 10.4pt, fill: body)[#values.join("  ·  ")]
+    #box(width: 36mm - measure(lbl).width)
+    #text(size: 9.8pt, fill: body)[#values.join("  ·  ")]
   ]
 ]
 
@@ -225,23 +219,23 @@
 
 // ─── document ─────────────────────────────────────────────────────────────────
 
-#block[#text(size: 25pt, weight: 700, tracking: -0.024em, fill: ink)[#cv.name]]
-#v(1pt)
-#block[#text(size: 10.6pt, weight: 550, fill: accent)[#cv.role]]
+#block[#text(size: 22pt, weight: 700, tracking: -0.02em, fill: ink)[#cv.name]]
+#v(2pt)
+#block[#text(size: 10pt, weight: 500, fill: muted)[#cv.role]]
 #v(6pt)
 #for row in cv.contact [
-  #block[
-    #set text(font: "IBM Plex Mono", size: 8.8pt, fill: muted)
+  #block(above: 0pt, below: 2pt)[
+    #set text(font: "IBM Plex Mono", size: 8.2pt, fill: muted)
     #for (i, c) in row.enumerate() [
       #if i > 0 [#text(fill: faint)[  |  ]]
       #if c.at(1) == "" [#c.at(0)] else [#link(c.at(1))[#c.at(0)]]
     ]
   ]
 ]
-#v(9pt)
-#line(length: 100%, stroke: 1pt + rule)
-#v(9pt)
-#block[#parse(cv.summary)]
+#v(7pt)
+#line(length: 100%, stroke: 0.7pt + rule)
+#v(7pt)
+#block[#text(size: 9.8pt)[#parse(cv.summary)]]
 
 #for s in cv.sections [
   #section(s.title)

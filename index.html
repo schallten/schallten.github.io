@@ -69,7 +69,7 @@
 
   <main>
     <h1 class="name">Abhinav <span class="handle">(schallten)</span></h1>
-    <p class="role">Backend Engineer &mdash; Go &middot; Python &middot; C++ &middot; Gleam</p>
+    <p class="role">Backend Engineer &mdash; Go &middot; Python &middot; C++</p>
     <p class="availability"><span class="dot" aria-hidden="true"></span> Bhubaneswar, India &middot; Open to Backend / SDE Internships &middot; Remote / Hybrid</p>
 
     <div class="cta-row">
@@ -80,7 +80,7 @@
 
     <section class="bio">
       <p>Third-year BTech Computer Science and Systems Engineering student at KIIT, building backend and networked systems in Go and Python.</p>
-      <p>I like the parts of programming that live close to the machine: protocols, sockets, file formats, version control and mail servers. Recent work includes a mail server written from the RFC specifications, a service that provisions temporary Docker dev environments, and the backend for a Wi-Fi indoor positioning system.</p>
+      <p>I like the parts of programming that live close to the machine: protocols, sockets, file formats, version control and mail servers. Recent work includes a mail server written from the RFC specifications, a self-hosted runtime for running AI coding agents in Docker sandboxes, and the backend for a Wi-Fi indoor positioning system.</p>
       <p>Looking for Backend / SDE internship opportunities where I can work on server-side systems in Go or Python.</p>
       <p class="linkrow">
         <a class="link" href="https://github.com/schallten">github
@@ -97,8 +97,9 @@
 
     <h2 class="sec" id="skills">Technical Skills</h2>
     <dl class="skills">
-      <div class="skill-row"><dt>Languages</dt><dd>Go &middot; Python &middot; JavaScript &middot; C++ &middot; Java &middot; Gleam</dd></div>
-      <div class="skill-row"><dt>Backend &amp; Tools</dt><dd>Docker &middot; FastAPI &middot; SQLite &middot; Linux &middot; Git &middot; WebSockets</dd></div>
+      <div class="skill-row"><dt>Languages</dt><dd>Go &middot; Python &middot; JavaScript &middot; C++ &middot; Java</dd></div>
+      <div class="skill-row"><dt>Backend</dt><dd>FastAPI &middot; Docker &middot; PostgreSQL &middot; SQLite &middot; WebSockets</dd></div>
+      <div class="skill-row"><dt>Tools</dt><dd>Linux &middot; Git</dd></div>
       <div class="skill-row"><dt>Frontend</dt><dd>React</dd></div>
       <div class="skill-row"><dt>Spoken</dt><dd>English (Proficient) &middot; Hindi (Native)</dd></div>
     </dl>
@@ -107,17 +108,17 @@
     <ul class="projects">
       <li class="project">
         <div class="p-head">
-          <b>TempDev &mdash; Temporary Cloud Dev Environments</b>
-          <span class="p-date">05/2026 &ndash; 06/2026</span>
+          <b>Titan &mdash; AI Coding Agent Runtime</b>
         </div>
-        <p class="tags">Go &middot; Docker &middot; WebSockets &middot; Cloudflared</p>
+        <p class="tags">Python &middot; FastAPI &middot; Docker &middot; PostgreSQL</p>
         <ul class="p-points">
-          <li>Self-hosted service provisioning isolated Docker containers with a browser terminal over WebSocket, per-environment SSH keys, and a public HTTPS URL via Cloudflare tunnel.</li>
-          <li>Caps each container at 512&nbsp;MB RAM, 0.5 CPU and 64 processes, runs non-root, and blocks cloud metadata endpoints. Benchmarked at ~400&nbsp;ms per container, 20 in ~1.6&nbsp;s.</li>
+          <li>Built a self-hosted AI coding-agent runtime that executes coding tasks as tracked jobs with an autonomous tool-use loop (read/write/run files) via OpenRouter.</li>
+          <li>Isolated each job in a Docker sandbox with a per-task workspace, memory/CPU/pid limits, no network access, and a read-only filesystem.</li>
+          <li>Implemented persisted job state/logs, async background execution with bounded concurrency, LLM retries, and restart/orphan-container recovery.</li>
+          <li>Built a web dashboard to submit tasks, monitor execution logs and results, and download generated files; covered by 70 automated tests.</li>
         </ul>
         <p class="p-links">
-          <a class="link" href="https://schallten.github.io/container-provider/">live demo</a>
-          <a class="link" href="https://github.com/schallten/container-provider">source code</a>
+          <a class="link" href="https://github.com/schallten/TITAN">source code</a>
         </p>
       </li>
 
