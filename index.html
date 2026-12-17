@@ -1,228 +1,136 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
-<title>Abhinav (schallten) — Backend Engineer</title>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Abhinav (schallten) — Backend Engineer based in Bhubaneswar, India. Building backend and networked systems in Go and Python: a mail server from the RFC specs, a Docker dev-environment service, and a Wi-Fi indoor positioning backend. Open to Backend / SDE internships.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Abhinav (schallten) — Backend Engineer">
-<meta property="og:description" content="Backend Engineer in Go &amp; Python. Mail server from RFC specs, Docker dev-environment service, Wi-Fi positioning backend. Open to Backend / SDE internships.">
-<meta property="og:url" content="https://schallten.github.io/">
-<meta property="og:image" content="https://schallten.github.io/og.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Abhinav (schallten) — Backend Engineer">
-<meta name="twitter:description" content="Backend Engineer in Go &amp; Python. Open to Backend / SDE internships.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%230c0c0e'/><text x='8' y='12' font-family='monospace' font-size='10' fill='%2383d88a' text-anchor='middle'>s</text></svg>">
-<link rel="stylesheet" href="schallten.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Abhinav",
-  "alternateName": "schallten",
-  "jobTitle": "Backend Engineer",
-  "description": "Backend Engineer building networked systems in Go and Python.",
-  "email": "mailto:1899abhinav@gmail.com",
-  "url": "https://schallten.github.io/",
-  "address": { "@type": "PostalAddress", "addressLocality": "Bhubaneswar", "addressRegion": "Odisha", "addressCountry": "IN" },
-  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Kalinga Institute of Industrial Technology (KIIT)" },
-  "sameAs": [
-    "https://github.com/schallten",
-    "https://www.linkedin.com/in/abhinav-592907335/"
-  ],
-  "knowsAbout": ["Go", "Python", "C++", "Docker", "PostgreSQL", "Linux"]
-}
-</script>
-<script>
-/* no-flash theme bootstrap: localStorage > system > dark */
-(function () {
-  try {
-    var d = document.documentElement, t = localStorage.getItem('theme');
-    if (t !== 'light' && t !== 'dark') {
-      t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abhinav</title>
+  <meta name="description" content="Abhinav — Backend Engineer in Go and Python.">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark');
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    html { color-scheme: light; }
+    body {
+      margin: 24px;
+      max-width: 760px;
+      font-family: "Times New Roman", Times, serif;
+      line-height: 1.4;
+      background: #fff;
+      color: #000;
     }
-    d.setAttribute('data-theme', t);
-    d.style.colorScheme = t;
-  } catch (e) {}
-})();
-</script>
+    h1, h2, h3 { margin-bottom: 8px; }
+    h2 { margin-top: 28px; }
+    p { margin: 8px 0; }
+    a { color: #0000ee; }
+    a:visited { color: #551a8b; }
+    .top { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .photos { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 12px; margin: 16px 0 24px; }
+    .photos img { width: 160px; height: auto; display: block; }
+    #theme-toggle {
+      font: inherit;
+      background: #fff;
+      color: #000;
+      border: 1px solid #000;
+      padding: 2px 6px;
+      cursor: pointer;
+      line-height: 1;
+    }
+    #theme-toggle svg { width: 16px; height: 16px; display: block; }
+    html.dark { color-scheme: dark; }
+    html.dark body { background: #111; color: #e6e6e6; }
+    html.dark a { color: #9ecbff; }
+    html.dark a:visited { color: #d0b3ff; }
+    html.dark #theme-toggle { background: #111; color: #e6e6e6; border-color: #e6e6e6; }
+  </style>
 </head>
 <body>
-<div class="shell">
-  <div class="glow" aria-hidden="true"></div>
 
-  <header>
-    <nav class="pills" aria-label="Primary">
-      <a href="index.html">~</a>
-      <a href="#projects">projects</a>
-      <a href="#skills">skills</a>
-      <a href="#education">education</a>
-      <a href="resume.pdf">resume</a>
-      <a href="#contact">contact</a>
-    </nav>
-    <button class="theme-btn" id="theme-btn" type="button" aria-label="Toggle color theme">
-      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+  <div class="top">
+    <h1>Abhinav</h1>
+    <button id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <svg id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+      </svg>
+      <svg id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="display:none">
+        <circle cx="12" cy="12" r="4"></circle>
+        <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+      </svg>
     </button>
-  </header>
+  </div>
 
-  <main>
-    <h1 class="name">Abhinav <span class="handle">(schallten)</span></h1>
-    <p class="role">Backend Engineer &mdash; Go &middot; Python &middot; C++</p>
-    <p class="availability"><span class="dot" aria-hidden="true"></span> Bhubaneswar, India &middot; Open to Backend / SDE Internships &middot; Remote / Hybrid</p>
+  <p>Backend Engineer &mdash; Go / Python / C++</p>
+  <p>Bhubaneswar, India. Open to Backend / SDE internships.</p>
+  <p>
+    <a href="resume.pdf">Resume</a> |
+    <a href="https://github.com/schallten">GitHub</a> |
+    <a href="https://www.linkedin.com/in/abhinav-592907335/">LinkedIn</a> |
+    <a href="mailto:1899abhinav@gmail.com">Email</a>
+  </p>
 
-    <div class="cta-row">
-      <a class="btn btn-primary" href="#projects">View projects</a>
-      <a class="btn" href="resume.pdf">Download resume</a>
-      <a class="btn" href="mailto:1899abhinav@gmail.com">1899abhinav@gmail.com</a>
-    </div>
+  <div class="photos">
+    <img src="photos/joy_so_ancient.jpg" alt="Waves on a rocky beach">
+    <img src="photos/shade_of_reflected.jpg" alt="Clouds reflected on the sea">
+    <img src="photos/sun_shine_bilion.jpg" alt="The sun shining in the sky">
+    <img src="photos/water_ripple.jpg" alt="Interfering ripples on a lake">
+  </div>
 
-    <section class="bio">
-      <p>Third-year BTech Computer Science and Systems Engineering student at KIIT, building backend and networked systems in Go and Python.</p>
-      <p>I like the parts of programming that live close to the machine: protocols, sockets, file formats, version control and mail servers. Recent work includes a mail server written from the RFC specifications, a self-hosted runtime for running AI coding agents in Docker sandboxes, and the backend for a Wi-Fi indoor positioning system.</p>
-      <p>Looking for Backend / SDE internship opportunities where I can work on server-side systems in Go or Python.</p>
-      <p class="linkrow">
-        <a class="link" href="https://github.com/schallten">github
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
-        </a>
-        <a class="link" href="https://www.linkedin.com/in/abhinav-592907335/">linkedin
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
-        </a>
-        <a class="link" href="mailto:1899abhinav@gmail.com">1899abhinav@gmail.com
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
-        </a>
-      </p>
-    </section>
+  <h2>About</h2>
+  <p>Third-year CS student at KIIT. I build backend and networked systems in Go and Python (protocols, mail servers, Docker runtimes).</p>
 
-    <h2 class="sec" id="skills">Technical Skills</h2>
-    <dl class="skills">
-      <div class="skill-row"><dt>Languages</dt><dd>Go &middot; Python &middot; JavaScript &middot; C++ &middot; Java</dd></div>
-      <div class="skill-row"><dt>Backend</dt><dd>FastAPI &middot; Docker &middot; PostgreSQL &middot; SQLite &middot; WebSockets</dd></div>
-      <div class="skill-row"><dt>Tools</dt><dd>Linux &middot; Git</dd></div>
-      <div class="skill-row"><dt>Frontend</dt><dd>React</dd></div>
-      <div class="skill-row"><dt>Spoken</dt><dd>English (Proficient) &middot; Hindi (Native)</dd></div>
-    </dl>
+  <h2>Skills</h2>
+  <p><b>Languages:</b> Go, Python, JavaScript, C++, Java</p>
+  <p><b>Backend:</b> FastAPI, Docker, PostgreSQL, SQLite, WebSockets</p>
+  <p><b>Tools:</b> Linux, Git</p>
 
-    <h2 class="sec" id="projects">Selected Projects</h2>
-    <ul class="projects">
-      <li class="project">
-        <div class="p-head">
-          <b>Titan &mdash; AI Coding Agent Runtime</b>
-        </div>
-        <p class="tags">Python &middot; FastAPI &middot; Docker &middot; PostgreSQL</p>
-        <ul class="p-points">
-          <li>Built a self-hosted AI coding-agent runtime that executes coding tasks as tracked jobs with an autonomous tool-use loop (read/write/run files) via OpenRouter.</li>
-          <li>Isolated each job in a Docker sandbox with a per-task workspace, memory/CPU/pid limits, no network access, and a read-only filesystem.</li>
-          <li>Implemented persisted job state/logs, async background execution with bounded concurrency, LLM retries, and restart/orphan-container recovery.</li>
-          <li>Built a web dashboard to submit tasks, monitor execution logs and results, and download generated files; covered by 70 automated tests.</li>
-        </ul>
-        <p class="p-links">
-          <a class="link" href="https://github.com/schallten/TITAN">source code</a>
-        </p>
-      </li>
+  <h2>Projects</h2>
 
-      <li class="project">
-        <div class="p-head">
-          <b>TinyMail &mdash; Mail Server</b>
-          <span class="p-date">08/2026</span>
-        </div>
-        <p class="tags">Go &middot; TCP &middot; SMTP (RFC 5321) &middot; POP3 (RFC 1939)</p>
-        <ul class="p-points">
-          <li>Implemented SMTP and POP3 servers from the specifications with zero dependencies; tested with Thunderbird.</li>
-          <li>Stores mail as <code>.eml</code> files using crash-safe writes (temp file, fsync, rename), so a crash never leaves a half-written message; per-user mailboxes behind password auth.</li>
-        </ul>
-        <p class="p-links">
-          <a class="link" href="https://github.com/schallten/tinyMail">source code</a>
-        </p>
-      </li>
+  <p><b><a href="https://github.com/schallten/TITAN">Titan</a></b> &mdash; Self-hosted AI coding-agent runtime that runs jobs in isolated Docker sandboxes. (Python, FastAPI, Docker, PostgreSQL)</p>
 
-      <li class="project">
-        <div class="p-head">
-          <b>Wi-Fi Indoor Positioning &mdash; Backend (Team Project)</b>
-          <span class="p-date">07/2026 &ndash; present</span>
-        </div>
-        <p class="tags">Gleam &middot; Erlang/BEAM &middot; SQLite &middot; Turso/libSQL</p>
-        <ul class="p-points">
-          <li>Sole backend author: per-room Wi-Fi signal statistics (running mean and variance) with confidence-scored room matching; identifies the room from phone scans, with no GPS or extra hardware.</li>
-          <li>JWT access-code auth, SQLite locally with Turso/libSQL in the cloud behind one interface, plus rate limiting. 76 automated tests.</li>
-        </ul>
-        <p class="p-links">
-          <a class="link" href="https://github.com/Raunderz/ibnIPS">source code</a>
-        </p>
-      </li>
-    </ul>
+  <p><b><a href="https://github.com/schallten/tinyMail">TinyMail</a></b> &mdash; SMTP/POP3 mail server built from RFC specs in Go with crash-safe <code>.eml</code> storage. (Go)</p>
 
-    <h3 class="subsec">Other Experiments</h3>
-    <ul class="other">
-      <li><a class="link" href="https://github.com/schallten/pmg"><b>PMG</b></a> &mdash; Git-like version control CLI in Go (SHA-256 hashing) with a React/FastAPI dashboard. Deliberately linear-history only, as a study of Git&rsquo;s object model. <span class="p-date">10/2025 &ndash; 12/2025</span></li>
-      <li><a class="link" href="https://github.com/schallten/micro-tftp"><b>Micro-TFTP</b></a> &mdash; Trivial File Transfer Protocol over UDP, in Python and C.</li>
-      <li><a class="link" href="https://github.com/schallten/battleship"><b>Battleship</b></a> &mdash; 1v1 Battleship over raw UDP, in Zig.</li>
-      <li><a class="link" href="dbms.html"><b>ER Diagram Generator</b></a> &mdash; Browser tool to generate database ER diagrams.</li>
-    </ul>
+  <p><b><a href="https://github.com/Raunderz/ibnIPS">Wi-Fi Indoor Positioning</a></b> &mdash; Backend that identifies a room from Wi-Fi signal stats. (Gleam, Erlang/BEAM)</p>
 
-    <h2 class="sec" id="education">Education</h2>
-    <div class="edu">
-      <div class="p-head">
-        <b>Kalinga Institute of Industrial Technology (KIIT)</b>
-        <span class="p-date">08/2024 &ndash; 06/2028</span>
-      </div>
-      <p class="tags">BTech, Computer Science and Systems Engineering &middot; Bhubaneswar, Odisha, India</p>
-    </div>
+  <p><b>Other:</b>
+    <a href="https://github.com/schallten/pmg">PMG</a>,
+    <a href="https://github.com/schallten/micro-tftp">Micro-TFTP</a>,
+    <a href="https://github.com/schallten/battleship">Battleship</a>,
+    <a href="dbms.html">ER Diagram Generator</a>
+  </p>
 
-    <div class="form-card" id="contact">
-      <h2>Contact</h2>
-      <ul class="contact-list">
-        <li><span>Email</span><a class="link" href="mailto:1899abhinav@gmail.com">1899abhinav@gmail.com</a></li>
-        <li><span>LinkedIn</span><a class="link" href="https://www.linkedin.com/in/abhinav-592907335/">linkedin.com/in/abhinav-592907335</a></li>
-        <li><span>GitHub</span><a class="link" href="https://github.com/schallten">github.com/schallten</a></li>
-        <li><span>Location</span>Bhubaneswar, Odisha, India &middot; Open to Remote / Hybrid</li>
-      </ul>
-      <form id="shout" novalidate>
-        <input type="email" name="email" placeholder="your email" required autocomplete="email">
-        <textarea name="message" placeholder="your message here" required></textarea>
-        <div class="form-foot"><button class="send" type="submit">Send</button></div>
-      </form>
-      <p class="form-note">Email is the fastest way to reach me. The form opens your mail client &mdash; nothing is stored.</p>
-    </div>
-  </main>
+  <h2>Education</h2>
+  <p>BTech, Computer Science and Systems Engineering &mdash; KIIT (2024&ndash;2028)</p>
 
-  <footer>
-    <span>&copy; 2026 Abhinav (schallten) &middot; design inspired by <a href="https://www.0xn1nja.dev/" target="_blank" rel="noreferrer">0xn1nja</a></span>
-    <span class="foot-right">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0C17.8 4.6 18.8 5 18.8 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6a11.5 11.5 0 0 0 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
-      <a href="https://github.com/schallten">schallten</a>
-    </span>
-  </footer>
-</div>
+  <h2>Contact</h2>
+  <p>
+    <a href="mailto:1899abhinav@gmail.com">1899abhinav@gmail.com</a> |
+    <a href="https://www.linkedin.com/in/abhinav-592907335/">LinkedIn</a> |
+    <a href="https://github.com/schallten">GitHub</a>
+  </p>
 
-<script>
-/* theme toggle */
-(function () {
-  var btn = document.getElementById('theme-btn');
-  btn.addEventListener('click', function () {
-    var cur = document.documentElement.getAttribute('data-theme');
-    var next = cur === 'dark' ? 'light' : 'dark';
-    document.documentElement.setAttribute('data-theme', next);
-    document.documentElement.style.colorScheme = next;
-    try { localStorage.setItem('theme', next); } catch (e) {}
-  });
-})();
+  <script>
+    (function () {
+      var btn = document.getElementById('theme-toggle');
+      var moon = document.getElementById('icon-moon');
+      var sun = document.getElementById('icon-sun');
+      function sync() {
+        var dark = document.documentElement.classList.contains('dark');
+        moon.style.display = dark ? 'none' : 'block';
+        sun.style.display = dark ? 'block' : 'none';
+        btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+        btn.setAttribute('title', dark ? 'Switch to light mode' : 'Switch to dark mode');
+      }
+      sync();
+      btn.addEventListener('click', function () {
+        document.documentElement.classList.toggle('dark');
+        try { localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light'); } catch (e) {}
+        sync();
+      });
+    })();
+  </script>
 
-/* contact form -> mailto */
-(function () {
-  var form = document.getElementById('shout');
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var email = form.email.value.trim();
-    var msg = form.message.value.trim();
-    if (!email || !msg) { (email ? form.message : form.email).focus(); return; }
-    var body = msg + '\n\n-- from ' + email;
-    location.href = 'mailto:1899abhinav@gmail.com'
-      + '?subject=' + encodeURIComponent('message from ' + email)
-      + '&body=' + encodeURIComponent(body);
-  });
-})();
-</script>
 </body>
 </html>
