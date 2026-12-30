@@ -26,7 +26,7 @@
     ),
   ),
 
-  summary: "Computer Science student at KIIT focused on backend and systems engineering. Built Go and Python projects including an RFC-based mail server, an AI coding-agent runtime with Docker sandboxed execution, and a Wi-Fi indoor positioning backend.",
+  summary: "Computer Science student at KIIT focused on backend and systems engineering. Built Go and Python projects including an RFC-based mail server, an AI coding-agent runtime with Docker sandboxed execution, and a Wi-Fi indoor positioning backend. Also built hardware prototypes (drones, path-following robots, robotic arms) as a hobbyist.",
 
   sections: (
     (
